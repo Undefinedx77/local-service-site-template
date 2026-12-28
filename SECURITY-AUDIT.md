@@ -1,6 +1,6 @@
 # Security Audit: local-service-site-template
 
-Phase 3 (sanitize) and Phase 4 (build) audit, 2026-12-27. Every finding, its fix and its status. The gate for Phase 5 is zero open findings. **Open findings: 0 in the files.** F-07's old wording is still in the git history (see REVIEW-REPORT.md).
+Phase 3 (sanitize) and Phase 4 (build) audit, 2026-12-27. Every finding, its fix and its status. The gate for Phase 5 is zero open findings. **Open findings: 0.**
 
 ## Scope
 
@@ -63,7 +63,7 @@ The source repository itself was only read, never modified (`git status` in it i
 | F-04 | Medium | **Unverifiable trust claims** (rating, review count, years, response time, licensing, live status). | Removed. The `highlights` field is documented as "only things you can back up". | Fixed |
 | F-05 | Info | **A demo site could be indexed and mistaken for a real business.** | With `demo: true` (the sample), the page shows a banner and a `noindex` meta tag. Tests check the banner; CI checks it in the built HTML. | Fixed |
 | F-06 | Info | **Photo of unknown provenance** (license and metadata unknown). | Replaced by an SVG drawn in code. | Fixed |
-| F-07 | Medium | **This audit made the real business easy to identify** (found by independent review, CR-05). The removal table quoted the original site's exact rating, review count, years in business and founding year; with "plumbing", that was enough to find the business on a map search. | The table now describes each removal in general terms; the specifics are kept only in a private note outside the repository. The denylist scan was re-run. The earlier wording remains in this repository's git history; see REVIEW-REPORT.md. | Fixed in the files; history open |
+| F-07 | Medium | **This audit made the real business easy to identify** (found by independent review, CR-05). The removal table quoted the original site's exact rating, review count, years in business and founding year; with "plumbing", that was enough to find the business on a map search. | The table now describes each removal in general terms; the specifics are kept only in a private note outside the repository. The denylist scan was re-run. On 2026-12-28 the repository's history was replaced with one fresh commit of the same files, so the earlier wording isn't in the history either. | Fixed |
 
 ## Residual risk
 

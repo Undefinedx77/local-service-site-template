@@ -2,14 +2,19 @@
 
 ## Status
 
+**History note:** this repository's history was replaced on 2026-12-28 by one fresh commit with identical files (CR-05). Commit hashes quoted below for earlier gates and reviews refer to the replaced history.
+
+
 | Review | Status |
 |---|---|
 | Self-review during the build (Claude Code) | Done, below |
 | Independent review | Separate Claude session on commit `75db6b3`, 2026-12-27. Findings: 1, all fixed or recorded (see "Independent review findings"). |
-| Owner review (Joey Al) | Not yet recorded |
+| Owner review (Joey Al) | Done, 2026-12-27: read the README on GitHub and reviewed the repository |
 | Gemini review | Not done: the CLI's free sign-in no longer supports this client. Not claimed anywhere |
 
-The README's "How this was built" line is: "Built with Claude Code. Independently reviewed in a separate Claude session. Details in REVIEW-REPORT.md." The owner review is added to it, and to this table, once Joey Al confirms he has read the README on GitHub.
+The README's "How this was built" line is: "Built with Claude Code. Independently reviewed in a separate Claude session, and reviewed by Joey Al. Details in REVIEW-REPORT.md."
+
+Owner review: Joey Al, 2026-12-27
 
 ## Phase 5 results (fresh clone, commit `b9e7c88`)
 
@@ -37,7 +42,6 @@ The README's "How this was built" line is: "Built with Claude Code. Independentl
 
 ## Open items
 
-- The owner review (Joey Al), not yet recorded.
 - Screenshot placeholder in the README.
 - Joey deploys to Vercel after review (plan); the README's hosting settings are standard but untested for this repo.
 - Contrast is checked for the palette tokens, not for every rendered element; no automated axe run in a real browser.
@@ -55,4 +59,4 @@ From the separate Claude session's review of commit `75db6b3` (2026-12-27).
 
 | ID | Severity | Finding | Fix |
 |---|---|---|---|
-| CR-05 | Medium | This audit's removal table quoted enough specifics (rating, review count, years in business, founding year) to identify the real business. | Removals now described in general terms; specifics kept only in a private note outside the repo; denylist scan re-run. Recorded as SECURITY-AUDIT F-07. The old wording is still in this repository's git history: **open until the history is replaced** (owner decision). |
+| CR-05 | Medium | This audit's removal table quoted enough specifics (rating, review count, years in business, founding year) to identify the real business. | Removals now described in general terms; specifics kept only in a private note outside the repo; denylist scan re-run. Recorded as SECURITY-AUDIT F-07. On 2026-12-28 the git history was replaced with one fresh commit of identical files (same tree hash), and the GitHub repository was recreated, so the old wording is in no commit. |

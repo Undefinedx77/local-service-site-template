@@ -76,7 +76,7 @@ TanStack Start, React 19, Vite 8, Tailwind CSS 4 and shadcn/ui components (Radix
 
 ## How this was built
 
-Built with Claude Code. Independently reviewed in a separate Claude session. Details in REVIEW-REPORT.md.
+Built with Claude Code. Independently reviewed in a separate Claude session, and reviewed by Joey Al. Details in REVIEW-REPORT.md.
 
 ## License and contact
 
