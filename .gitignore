@@ -1,0 +1,18 @@
+# secrets and private terms
+.env
+.env.*
+!.env.example
+.scan-denylist
+
+# build output
+node_modules/
+dist/
+.output/
+.tanstack/
+.nitro/
+coverage/
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/

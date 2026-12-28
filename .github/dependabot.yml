@@ -1,0 +1,25 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    groups:
+      dev-dependencies:
+        dependency-type: development
+    ignore:
+      # TypeScript majors wait until typescript-eslint supports them (see docs/DECISIONS.md)
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
+      # @types/node stays on the major of the lowest supported Node (22)
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+      # ESLint stays on 9 until eslint-plugin-jsx-a11y supports 10
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
+      - dependency-name: "@eslint/js"
+        update-types: ["version-update:semver-major"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
